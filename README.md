@@ -19,6 +19,6 @@ database design to APIs, interfaces, and deployment.
 
 TypeScript · Python · Go · React · Django / FastAPI · PostgreSQL · Docker · Kubernetes · AirFlow · AWS
 
-Outside work: homelabbing, LitRPG, hiking, and bachata.
+Outside work hobbies: homelabbing, LitRPG, gaming, hiking, and bachata.
 
 [LinkedIn](https://www.linkedin.com/in/vitalie-cociug) · [Email](mailto:vitalie.c.dev@gmail.com)
