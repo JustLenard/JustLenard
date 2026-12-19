@@ -1,24 +1,24 @@
-# 🏄‍♂️ Cociug Vitalie
+# Cociug Vitalie
 
-**`Full Stack Developer`**
+**Senior Full-Stack Engineer** · Bucharest, Romania
 
-I am a self-taught developer with approximately 3 years of coding experience. Through my chosen path, I've cultivated a strong sense of autonomy and a can-do attitude. I excel in navigating ambiguity and consistently hit the ground running.
+With **5+ years of professional experience**, I build AI systems and production platforms, from architecture and
+database design to APIs, interfaces, and deployment.
 
----
+### Selected work
 
-### 🧰 Languages and Tools
+- **AI-assisted production fixes.** Designed and built a pipeline that processes **2M+ log lines daily**, traces
+  failures across repositories, and generates tested patches for engineer review. It shipped **60+ production fixes in
+  its first month**.
+- **End-to-end platform delivery.** Built and shipped multiple client platforms, owning system design, database
+  architecture, backend and frontend development, and production deployment.
+- **ML pricing & deal detection.** Built a private platform that scans **~5,400 laptop listings hourly**, extracts specs
+  from text and photos, and uses a nightly retrained model to identify underpriced devices.
 
-<img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-<br />
+### Core stack
 
-#
+TypeScript · Python · Go · React · Django / FastAPI · PostgreSQL · Docker · Kubernetes · AirFlow · AWS
+
+Outside work: homelabbing, LitRPG, hiking, and bachata.
+
+[LinkedIn](https://www.linkedin.com/in/vitalie-cociug) · [Email](mailto:vitalie.c.dev@gmail.com)
